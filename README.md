@@ -1,27 +1,109 @@
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:172554,100:6D28D9&text=Firza%20Malik&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=60&descSize=16&animation=fadeIn" alt="Firza Malik — AI Engineer, Machine Learning and Generative AI" />
 
+# Firza Malik
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Firza Malik) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/firza9065) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/firza malik) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@firzamalik10) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@firzamalik10) 
+**AI Engineer · Machine Learning Engineer · Generative AI & Agentic AI Developer**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![SolidJS](https://img.shields.io/badge/SolidJS-2c4f7c?style=for-the-badge&logo=solid&logoColor=c8c9cb) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![Gatsby](https://img.shields.io/badge/Gatsby-%23663399.svg?style=for-the-badge&logo=gatsby&logoColor=white) ![Buefy](https://img.shields.io/badge/Buefy-7957D5?style=for-the-badge&logo=buefy&logoColor=48289E) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=firza-malik&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=firza-malik&theme=blue-green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&theme=blue-green&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I build practical AI-powered applications that turn data, language models, and automation into useful software.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Firza Malik" /></a>
+<a href="https://www.linkedin.com/in/firza-malik-7792812a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/firza-malik"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=firza-malik&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=firza-malik&icon=2&color=0)](https://visitcount.itsvg.in)
 
-<!-
--->
+## About Me
+
+I'm an **AI Engineer** focused on building practical software with **machine learning, generative AI, and large language models**. I work on applications that transform information into actionable insights, streamline repetitive tasks, and make AI capabilities useful within real workflows.
+
+My interests include LLM application development, model fine-tuning, retrieval-augmented generation (RAG), and agentic AI workflows. I aim to build systems that are understandable, useful, and evaluated against the problems they are designed to solve.
+
+## AI Solutions & Services
+
+I work on designing and developing AI-powered solutions for businesses, startups, and product teams, including:
+
+- **Custom AI applications** — integrating machine learning and language-model capabilities into practical software.
+- **AI chatbots & virtual assistants** — task-focused assistants for customer support, internal knowledge, and business workflows.
+- **Machine learning solutions** — data preparation, predictive modeling, classification, and model evaluation.
+- **Generative AI & LLM applications** — applications powered by language models and model APIs.
+- **RAG knowledge assistants** — retrieving relevant information from documents and knowledge bases to ground AI responses.
+- **Agentic AI workflows** — tool-using agents and coordinated multi-step workflows for well-defined tasks.
+- **Business process automation** — connecting AI models, APIs, and existing tools to reduce repetitive manual work.
+- **AI data solutions** — extracting, processing, analyzing, and presenting information through intelligent applications.
+
+*These describe the types of solutions I work on. The project descriptions below distinguish implemented functionality from proposed designs.*
+
+## Technical Skills
+
+*Technologies and concepts from my hands-on development and learning. Skill badges do not imply expert-level proficiency in every tool.*
+
+| Category | Technologies |
+|---|---|
+| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| **Machine Learning & Data** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
+| **Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
+| **Generative AI & LLMs** | ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) ![Fine Tuning](https://img.shields.io/badge/LLM%20Fine--Tuning-5B21B6?style=flat-square) |
+| **Agentic AI** | ![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square) ![Agent Workflows](https://img.shields.io/badge/Agent%20Workflows-0891B2?style=flat-square) |
+| **AI Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square) |
+| **Tools & Integrations** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Olostep API](https://img.shields.io/badge/Olostep%20API-0891B2?style=flat-square) |
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/firza-malik/ExportMateAI">ExportMateAI</a></h3>
+      <p><strong>AI-powered export intelligence & buyer discovery</strong></p>
+      <p>An AI-assisted research application designed to help exporters discover and assess potential international B2B buyers.</p>
+      <ul>
+        <li>Discovers potential international companies and researches their websites.</li>
+        <li>Extracts publicly available business information and contact details where found.</li>
+        <li>Uses an LLM for buyer-relevance analysis alongside application-calculated scoring and supporting evidence checks.</li>
+        <li>Creates editable outreach email drafts for human review; it does not send emails automatically.</li>
+        <li>Provides a Streamlit interface and CSV export.</li>
+      </ul>
+      <p><sub>Python · Streamlit · Olostep API · LLM APIs · Pandas · Pydantic</sub></p>
+      <p><a href="https://github.com/firza-malik/ExportMateAI">Explore repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/firza-malik/NetGuardAI">NetGuardAI</a></h3>
+      <p><strong>Network threat detection — research & engineering specification</strong></p>
+      <p>A proposed AI-assisted network security workflow for classifying traffic, surfacing anomalies, and explaining suspicious activity through a SOC-style interface.</p>
+      <ul>
+        <li>Documents a machine-learning approach to network traffic classification.</li>
+        <li>Outlines anomaly-detection components using a Denoising Autoencoder and Isolation Forest.</li>
+        <li>Proposes Qwen-powered natural-language explanations for threat findings.</li>
+        <li>Describes a Streamlit SOC-style dashboard concept.</li>
+      </ul>
+      <p><strong>Project status:</strong> The repository presents an engineering specification and proposed architecture. The listed hybrid components should not be read as proof that the complete system is implemented, deployed, or independently evaluated.</p>
+      <p><sub>Python · Scikit-learn · PyTorch · Qwen · Streamlit (proposed architecture)</sub></p>
+      <p><a href="https://github.com/firza-malik/NetGuardAI">Explore technical specification →</a></p>
+    </td>
+  </tr>
+</table>
+
+## Current Areas of Focus
+
+- **LLM engineering:** prompt design, model integration, and task-specific fine-tuning.
+- **Retrieval-augmented generation:** grounding language-model responses in relevant source material.
+- **Agentic AI:** tool use, workflow orchestration, and multi-agent system design.
+- **Machine learning engineering:** reliable data preparation, model evaluation, and application integration.
+- **AI automation:** connecting intelligent components with APIs and business workflows.
+
+## Let's Connect
+
+Have an AI idea, product challenge, or workflow you'd like to improve? I'm open to discussing **AI development opportunities, technical collaborations, and business inquiries**.
+
+- **Email:** [firzamalik10@gmail.com](mailto:firzamalik10@gmail.com)
+- **LinkedIn:** [linkedin.com/in/firza-malik-7792812a1](https://www.linkedin.com/in/firza-malik-7792812a1/)
+- **GitHub:** [github.com/firza-malik](https://github.com/firza-malik)
+
+<div align="center">
+
+<sub>Building useful AI systems with a focus on practical engineering.</sub>
+
+</div>
