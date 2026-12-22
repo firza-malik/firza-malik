@@ -114,6 +114,24 @@ I work on designing and developing AI-powered solutions for businesses, startups
       <p><a href="https://github.com/firza-malik/2nd-project">Explore repository →</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/firza-malik/research-help">Research Help</a></h3>
+      <p><strong>AI-powered study and research assistant</strong></p>
+      <p>A Streamlit application that combines Gemini-powered topic summaries and assignment drafting with academic paper discovery, PDF export, note management, study planning, and an optional helper-bot panel.</p>
+      <ul>
+        <li>Searches research papers through arXiv, Semantic Scholar, and Crossref.</li>
+        <li>Generates editable academic assignment drafts and exports them as PDFs.</li>
+        <li>Stores notes locally with SQLite and supports download and deletion.</li>
+        <li>Supports sending assignment PDFs through Gmail SMTP when configured.</li>
+      </ul>
+      <p><sub>Python · Streamlit · Google Gemini API · SQLite · FPDF · REST APIs</sub></p>
+      <p><a href="https://github.com/firza-malik/research-help">Explore repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><em>More projects and experiments are available in my GitHub repositories.</em></p>
+    </td>
+  </tr>
 </table>
 
 ## Current Areas of Focus
