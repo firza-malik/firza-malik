@@ -84,6 +84,27 @@ I work on designing and developing AI-powered solutions for businesses, startups
       <p><a href="https://github.com/firza-malik/NetGuardAI">Explore technical specification →</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/firza-malik/phishing-attack-detection">Phishing Attack Detection</a></h3>
+      <p><strong>AI-powered phishing URL analysis with an Artificial Neural Network</strong></p>
+      <p>A Streamlit-based machine-learning application that analyzes URL characteristics and uses a trained ANN model to estimate whether a submitted website URL may be associated with phishing activity.</p>
+      <ul>
+        <li>Extracts URL-based features such as URL length and selected character or token counts.</li>
+        <li>Applies a saved preprocessing scaler to prepare the feature vector for inference.</li>
+        <li>Uses a trained TensorFlow/Keras ANN model to generate a phishing score.</li>
+        <li>Displays an assessment through an interactive Streamlit interface.</li>
+        <li>Includes a Jupyter Notebook for exploring model development.</li>
+      </ul>
+      <p><sub>Python · TensorFlow · Keras · Streamlit · NumPy · Scikit-learn · Joblib</sub></p>
+      <p><strong>Note:</strong> This is an educational URL-analysis project. Its prediction is an estimate, not a guarantee that a website is safe or malicious.</p>
+      <p><a href="https://github.com/firza-malik/phishing-attack-detection">Explore repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>More projects coming soon</h3>
+      <p>I'm continuing to build and document practical AI and machine-learning applications.</p>
+    </td>
+  </tr>
 </table>
 
 ## Current Areas of Focus
