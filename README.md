@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:172554,100:6D28D9&text=Firza%20Malik&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=60&descSize=16&animation=fadeIn" alt="Firza Malik — AI Engineer, Machine Learning and Generative AI" />
 
-# Firza Malik
+# Firza ghori
 
 **AI Engineer · Machine Learning Engineer · Generative AI & Agentic AI Developer**
 
