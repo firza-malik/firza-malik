@@ -101,8 +101,17 @@ I work on designing and developing AI-powered solutions for businesses, startups
       <p><a href="https://github.com/firza-malik/phishing-attack-detection">Explore repository →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>More projects coming soon</h3>
-      <p>I'm continuing to build and document practical AI and machine-learning applications.</p>
+      <h3><a href="https://github.com/firza-malik/2nd-project">University Management System</a></h3>
+      <p><strong>Java Swing desktop application for university administration</strong></p>
+      <p>An academic software project associated with QUEST Nawabshah, designed to manage student and faculty records, leave information, examination results, and fee details.</p>
+      <ul>
+        <li>Student and faculty information management.</li>
+        <li>Leave records, examination results, and marks entry.</li>
+        <li>Fee structure and student fee forms.</li>
+        <li>Java Swing interface with MySQL database connectivity through JDBC.</li>
+      </ul>
+      <p><sub>Java · Swing · MySQL · JDBC</sub></p>
+      <p><a href="https://github.com/firza-malik/2nd-project">Explore repository →</a></p>
     </td>
   </tr>
 </table>
