@@ -1,26 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Firza Malik — AI Engineer</title>
-  <desc id="desc">A dark navy technology banner with abstract neural network and circuit details.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Firza Malik | AI Engineer</title>
+  <desc id="desc">A navy, electric blue, violet and cyan technology banner for Firza Malik, featuring an AI neural-network motif.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#101d3a"/><stop offset="1" stop-color="#17133a"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39c6f4"/><stop offset=".55" stop-color="#6688ff"/><stop offset="1" stop-color="#b28cff"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#4b75ff" stop-opacity=".28"/><stop offset="1" stop-color="#4b75ff" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9db8ff" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset=".52" stop-color="#111B35"/>
+      <stop offset="1" stop-color="#211744"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset=".52" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A8C7FA" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <ellipse cx="950" cy="160" rx="370" ry="270" fill="url(#glow)"/>
-  <g fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="2">
-    <path d="M760 72h105l35 35h110m-250 60h150l45-45h120M790 245h105l45-45h135M920 45v45l-35 35v60l45 45v55"/>
-    <path d="M1030 65h80v55h-80zm-110 125h75v55h-75z" stroke-opacity=".3"/>
-    <path d="M790 115l55 0 35 35m95 65 40 0 35-35" stroke-dasharray="5 8"/>
+  <rect width="1200" height="330" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="26" fill="url(#grid)"/>
+  <ellipse cx="980" cy="150" rx="360" ry="270" fill="url(#glow)"/>
+  <path d="M0 282 C220 245 370 350 610 292 S1000 245 1200 286 L1200 330 L0 330Z" fill="#58A6FF" opacity=".055"/>
+  <path d="M0 300 C240 265 400 355 650 305 S1000 270 1200 300" fill="none" stroke="url(#accent)" stroke-opacity=".35" stroke-width="2"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".58">
+    <path d="M760 74h100l36 36h92m-226 46h132l48-48h120M790 244h104l42-42h145M925 42v50l-34 34v60l47 47v48"/>
+    <path d="M1015 66h82v54h-82zm-104 124h76v55h-76z" stroke-opacity=".35"/>
+    <path d="M790 116h55l35 35m96 64h42l36-36" stroke-dasharray="5 8"/>
   </g>
-  <g fill="#67d8ff"><circle cx="865" cy="72" r="5"/><circle cx="1010" cy="107" r="5"/><circle cx="1090" cy="160" r="5"/><circle cx="895" cy="245" r="5"/><circle cx="1110" cy="245" r="5"/></g>
-  <g fill="#9c8cff"><circle cx="980" cy="205" r="4"/><circle cx="920" cy="45" r="4"/><circle cx="790" cy="115" r="4"/></g>
-  <rect x="70" y="68" width="5" height="204" rx="2.5" fill="url(#accent)"/>
-  <text x="105" y="145" fill="#f4f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="2">FIRZA MALIK</text>
-  <text x="108" y="190" fill="#8bdcff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" letter-spacing="2">AI ENGINEER</text>
-  <text x="108" y="229" fill="#c5cde3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Machine Learning  ·  Generative AI  ·  Agentic Systems</text>
-  <text x="108" y="276" fill="#8796b7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">BUILDING PRACTICAL INTELLIGENT SOFTWARE</text>
-  <path d="M105 245h330" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <g filter="url(#softGlow)">
+    <g fill="#22D3EE"><circle cx="860" cy="74" r="5"/><circle cx="988" cy="110" r="5"/><circle cx="1090" cy="156" r="5"/><circle cx="894" cy="244" r="5"/></g>
+    <g fill="#A78BFA"><circle cx="980" cy="202" r="4"/><circle cx="925" cy="42" r="4"/><circle cx="790" cy="116" r="4"/></g>
+  </g>
+  <rect x="72" y="66" width="5" height="202" rx="2.5" fill="url(#accent)"/>
+  <text x="108" y="142" fill="#F0F6FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="760" letter-spacing="2">FIRZA MALIK</text>
+  <text x="111" y="190" fill="#58A6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="2">AI ENGINEER</text>
+  <text x="111" y="229" fill="#D5DDF0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Machine Learning  ·  Generative AI  ·  Agentic AI</text>
+  <path d="M110 250h350" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+  <text x="111" y="281" fill="#93A4C4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">BUILDING PRACTICAL INTELLIGENT SOLUTIONS</text>
 </svg>
