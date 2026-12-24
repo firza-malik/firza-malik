@@ -1,6 +1,12 @@
 <div align="center">
 
-<a href="https://firza-malik.vercel.app/"><img src="./assets/profile-banner.svg" width="100%" alt="Firza Malik — AI Engineer | Machine Learning, Generative AI and Agentic AI" /></a>
+<a href="https://firza-malik.vercel.app/">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:172554,100:7C3AED&height=230&section=header&text=FIRZA%20MALIK&fontSize=64&fontColor=F0F6FC&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20Generative%20AI&descSize=19&descAlignY=57&descColor=58A6FF&animation=fadeIn" width="100%" alt="Firza Malik — AI Engineer, Machine Learning and Generative AI Developer" />
+</a>
+
+<a href="https://firza-malik.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+Practical+AI+%26+ML+Solutions;Developing+Generative+AI+Applications;Exploring+RAG+Pipelines+%26+AI+Agents;Experimenting+with+LoRA+%26+QLoRA;Turning+Ideas+into+Intelligent+Applications" alt="Animated AI engineering introduction" />
+</a>
 
 <a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/firza-malik-7792812a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
