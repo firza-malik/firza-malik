@@ -16,6 +16,8 @@ I build practical AI-powered applications that turn data, language models, and a
 
 ---
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+practical+AI+solutions;Machine+Learning+%7C+Generative+AI;LLMs+%7C+LoRA+%7C+QLoRA+%7C+Agentic+AI" alt="Typing animation" /></a>
+
 ## About Me
 
 I'm an **AI Engineer** focused on building practical software with **machine learning, generative AI, and large language models**. I work on applications that transform information into actionable insights, streamline repetitive tasks, and make AI capabilities useful within real workflows.
@@ -46,7 +48,7 @@ I work on designing and developing AI-powered solutions for businesses, startups
 | **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | **Machine Learning & Data** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
 | **Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
-| **Generative AI & LLMs** | ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) ![Fine Tuning](https://img.shields.io/badge/LLM%20Fine--Tuning-5B21B6?style=flat-square) |
+| **Generative AI & LLMs** | ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat-square) ![Fine Tuning](https://img.shields.io/badge/LLM%20Fine--Tuning-5B21B6?style=flat-square) ![Quantization](https://img.shields.io/badge/Quantization-2563EB?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA-0891B2?style=flat-square) ![QLoRA](https://img.shields.io/badge/QLoRA-0E7490?style=flat-square) |
 | **Agentic AI** | ![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square) ![Agent Workflows](https://img.shields.io/badge/Agent%20Workflows-0891B2?style=flat-square) |
 | **AI Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=flat-square) |
 | **Tools & Integrations** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Olostep API](https://img.shields.io/badge/Olostep%20API-0891B2?style=flat-square) |
@@ -141,6 +143,15 @@ I work on designing and developing AI-powered solutions for businesses, startups
 - **Agentic AI:** tool use, workflow orchestration, and multi-agent system design.
 - **Machine learning engineering:** reliable data preparation, model evaluation, and application integration.
 - **AI automation:** connecting intelligent components with APIs and business workflows.
+
+## GitHub Analytics
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <br/>
+  <img width="65%" src="https://streak-stats.demolab.com?user=firza-malik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
 ## Let's Connect
 
