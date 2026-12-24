@@ -33,8 +33,25 @@
 ## 🌐 My Portfolio
 
 <a href="https://firza-malik.vercel.app/">
-  <img src="https://image.thum.io/get/width/1400/crop/850/noanimate/https://firza-malik.vercel.app/" width="100%" alt="Preview of Firza Malik's AI Engineer portfolio website" />
+  <img src="https://image.thum.io/get/width/1400/crop/850/noanimate/https://firza-malik.vercel.app/" width="100%" alt="Desktop preview of Firza Malik's AI Engineer portfolio website" />
 </a>
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <b>Desktop View</b><br/>
+  <a href="https://firza-malik.vercel.app/">
+    <img src="https://image.thum.io/get/width/900/crop/700/noanimate/https://firza-malik.vercel.app/" width="100%" alt="Firza Malik portfolio desktop layout" />
+  </a>
+</td>
+<td align="center" width="50%">
+  <b>Mobile View</b><br/>
+  <a href="https://firza-malik.vercel.app/">
+    <img src="https://image.thum.io/get/width/390/crop/844/noanimate/https://firza-malik.vercel.app/" width="100%" alt="Firza Malik portfolio responsive mobile layout" />
+  </a>
+</td>
+</tr>
+</table>
 
 <sub>
   <b><a href="https://firza-malik.vercel.app/">firza-malik.vercel.app</a></b>
