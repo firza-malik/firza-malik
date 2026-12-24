@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:172554,100:6D28D9&text=Firza%20Malik&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=AI%20Engineer%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=60&descSize=16&animation=fadeIn" alt="Firza Malik — AI Engineer, Machine Learning and Generative AI" />
+<img width="100%" src="./assets/profile-banner.png" alt="Firza Malik — AI Engineer | Machine Learning | Generative AI" />
 
 # Firza Malik
 
@@ -154,13 +154,17 @@ I work on designing and developing AI-powered solutions for businesses, startups
   </picture>
 </div>
 
-## GitHub Analytics
+## GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-  <br/>
-  <img width="65%" src="https://streak-stats.demolab.com?user=firza-malik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+  <br />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
 
 ## Let's Connect
