@@ -7,6 +7,7 @@
 <a href="https://www.kaggle.com/firzamalik"><img src="https://img.shields.io/badge/Kaggle-Explore%20Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 <a href="https://medium.com/@firzamalik10"><img src="https://img.shields.io/badge/Medium-Read%20Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 <a href="https://github.com/firza-malik"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://firza-malik.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" /></a>
 
 <br/>
 
