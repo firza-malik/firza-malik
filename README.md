@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Firza Malik — AI Engineer" />
+<a href="https://firza-malik.vercel.app/"><img src="./assets/profile-banner.svg" width="100%" alt="Firza Malik — AI Engineer | Machine Learning, Generative AI and Agentic AI" /></a>
 
 <a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/firza-malik-7792812a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
