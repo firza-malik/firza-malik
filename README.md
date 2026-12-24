@@ -213,30 +213,44 @@ An application supporting research discovery and AI-assisted academic workflows.
 </tr>
 </table>
 
-## 🔬 Research Direction
+## 🔬 AI Research Interests
 
-I'm interested in applying AI to meaningful real-world problems, especially in healthcare and decision-support systems.
+I'm interested in exploring how AI can become more capable, explainable, efficient, and reliable across real-world applications. My research interests span several connected areas:
 
-One research direction I'm exploring is an **explainable multimodal AI framework for early stroke detection**, combining brain MRI information with selected clinical variables. The work considers separate imaging and clinical baselines, a fusion approach, and explainability methods such as Grad-CAM and SHAP.
+- **Generative AI & LLMs** — practical language-model applications, evaluation, and adaptation.
+- **Agentic AI & Multi-Agent Systems** — tool-using agents, autonomous workflows, and coordinated problem-solving.
+- **Explainable AI (XAI)** — making model behavior and predictions easier to interpret.
+- **Efficient LLMs** — LoRA, QLoRA, fine-tuning strategies, and quantization.
+- **AI Security & Responsible AI** — safer AI applications, validation, and trustworthy system design.
+- **Applied Machine Learning** — building and evaluating models for meaningful real-world problems.
 
 ```mermaid
-flowchart TD
-    A[Brain MRI] --> B[Image Preprocessing]
-    C[Clinical Variables] --> D[Clinical Data Preparation]
-    B --> E[Image Model]
-    D --> F[Clinical Model]
-    E --> G[Multimodal Fusion]
-    F --> G
-    G --> H[Prediction]
-    H --> I[Explainability]
-    I --> J[Grad-CAM + SHAP]
-
-    classDef input fill:#10243A,stroke:#22D3EE,color:#EAF6FF
-    classDef model fill:#17243B,stroke:#58A6FF,color:#EAF6FF
-    classDef output fill:#241D42,stroke:#A78BFA,color:#F4EDFF
-    class A,C input
-    class B,D,E,F,G model
-    class H,I,J output
+mindmap
+  root((AI Research))
+    Generative AI
+      LLM Applications
+      Evaluation
+      Adaptation
+    Agentic AI
+      Tool-Using Agents
+      Multi-Agent Systems
+      Autonomous Workflows
+    Explainable AI
+      Interpretability
+      Grad-CAM
+      SHAP
+    Efficient LLMs
+      LoRA
+      QLoRA
+      Quantization
+    AI Security
+      Responsible AI
+      Validation
+      Trustworthy Systems
+    Applied ML
+      Model Development
+      Feature Engineering
+      Evaluation
 ```
 
 ## ✍️ Writing & Knowledge Sharing
