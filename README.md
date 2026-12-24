@@ -144,6 +144,16 @@ I work on designing and developing AI-powered solutions for businesses, startups
 - **Machine learning engineering:** reliable data preparation, model evaluation, and application integration.
 - **AI automation:** connecting intelligent components with APIs and business workflows.
 
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated GitHub contribution graph snake" src="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 ## GitHub Analytics
 
 <div align="center">
