@@ -1,138 +1,293 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Firza Malik — AI Engineer | Machine Learning | Generative AI" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Firza Malik — AI Engineer" />
 
 <a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/firza-malik-7792812a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/firza-malik"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.kaggle.com/firzamalik"><img src="https://img.shields.io/badge/Kaggle-Explore%20Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://medium.com/@firzamalik10"><img src="https://img.shields.io/badge/Medium-Read%20Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://github.com/firza-malik"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=firza-malik&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/badge/Location-Sindh%2C%20Pakistan-0D9488?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+
+<br/><br/>
+
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=820&lines=Building+Practical+AI+%26+ML+Solutions;Exploring+Generative+AI+%26+LLM+Applications;Designing+RAG+Pipelines+%26+AI+Agents;Experimenting+with+LoRA%2C+QLoRA+%26+Quantization;Turning+Ideas+into+Intelligent+Applications" alt="Animated AI engineering introduction" /></a>
 
 </div>
 
 ---
 
+## 👋 About Me
+
+I'm an **AI Engineer** interested in building useful, reliable applications with **Machine Learning, Deep Learning, Generative AI, and Agentic AI**.
+
+I enjoy working across the AI development lifecycle — understanding a problem, preparing data, experimenting with models, integrating APIs, building application interfaces, and evaluating the result. My goal is to create AI systems that are not only interesting demos, but practical tools with clear purpose and responsible behavior.
+
+```python
+class FirzaMalik:
+    role = "AI Engineer"
+    focus = [
+        "Machine Learning & Deep Learning",
+        "Generative AI & LLM Applications",
+        "RAG & AI Agents",
+        "Model Fine-Tuning Concepts",
+        "AI Application Development"
+    ]
+    interests = [
+        "Explainable AI",
+        "Computer Vision",
+        "Secure and Responsible AI",
+        "Applied AI Research"
+    ]
+
+    motto = "Build it. Evaluate it. Make it useful."
+```
+
+## 🧭 My AI Engineering Workflow
+
+I approach projects as an end-to-end process, from problem understanding to evaluation and improvement.
+
+```mermaid
+flowchart LR
+    A([Problem]) --> B[Data Collection]
+    B --> C[Preprocessing & EDA]
+    C --> D[Model / LLM Selection]
+    D --> E[Training & Integration]
+    E --> F[Evaluation & Testing]
+    F --> G[Application & Deployment]
+    G --> H([Monitor & Improve])
+    H -. Feedback .-> C
+
+    classDef start fill:#10243A,stroke:#22D3EE,color:#EAF6FF,stroke-width:2px
+    classDef process fill:#17243B,stroke:#58A6FF,color:#EAF6FF
+    classDef finish fill:#241D42,stroke:#A78BFA,color:#F4EDFF,stroke-width:2px
+    class A,H start
+    class B,C,D,E,F,G process
+```
+
+## 🛠️ Technical Toolkit
+
 <div align="center">
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=58A6FF&center=true&vCenter=true&width=760&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+LLM+Applications;Retrieval-Augmented+Generation+(RAG);AI+Agents+%26+Workflow+Automation;Turning+ideas+into+practical+AI+systems" alt="Animated introduction: Machine Learning, Generative AI, RAG and AI Agents" /></a>
+### Programming & Data
+<img src="https://skillicons.dev/icons?i=python,cpp,java,numpy,pandas" alt="Programming and data tools" />
+
+### Machine Learning & Deep Learning
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,opencv" alt="Machine learning tools" />
+
+### AI Applications & Development
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,streamlit,git,github,vscode" alt="Application development tools" />
 
 </div>
 
-## About
-
-I'm an **AI Engineer** focused on building practical software with **machine learning, generative AI, and large language models**. I enjoy turning complex data and AI capabilities into useful applications, intelligent workflows, and decision-support tools.
-
-My areas of interest include model development and evaluation, LLM-powered applications, retrieval-augmented generation (RAG), fine-tuning concepts, and agentic AI systems. I value clear engineering, responsible use of AI, and honest evaluation of what a project can and cannot do.
-
-## What I Build
-
-- **Machine learning applications** — classification, prediction, data preparation, and model evaluation.
-- **Generative AI solutions** — LLM-powered assistants, content workflows, and application integrations.
-- **RAG systems** — document retrieval and grounded question-answering over knowledge sources.
-- **AI agents** — tool-using assistants and structured multi-step workflows.
-- **AI automation** — API integrations and workflow improvements for repetitive tasks.
-- **AI dashboards** — interfaces that make model outputs and analytical results easier to explore.
-
-## Technical Skills
-
-*Selected tools and concepts from hands-on development and ongoing learning. Badges represent familiarity, not a claim of expert-level proficiency in every technology.*
-
-| Area | Technologies & Concepts |
+| Area | Focus |
 |---|---|
-| **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **Machine Learning & Data** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| **Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
-| **Generative AI & LLMs** | ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-615EFF?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-0891B2?style=flat-square) |
-| **LLM Fine-Tuning Concepts** | ![Fine Tuning](https://img.shields.io/badge/LLM_Fine--Tuning-5B21B6?style=flat-square) ![Quantization](https://img.shields.io/badge/Quantization-2563EB?style=flat-square) ![LoRA](https://img.shields.io/badge/LoRA-0891B2?style=flat-square) ![QLoRA](https://img.shields.io/badge/QLoRA-0E7490?style=flat-square) |
-| **Agentic AI** | ![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat-square) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=flat-square) ![Agent Workflows](https://img.shields.io/badge/Agent_Workflows-0891B2?style=flat-square) |
-| **Application Development** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) |
-| **Tools & Integrations** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Olostep API](https://img.shields.io/badge/Olostep_API-0891B2?style=flat-square) |
+| **Machine Learning** | Data preprocessing, feature engineering, classification, model evaluation |
+| **Deep Learning** | Neural networks, computer vision, model experimentation |
+| **Generative AI** | LLM applications, prompt design, API integration |
+| **RAG & AI Agents** | Retrieval workflows, tool use, multi-step agent patterns |
+| **LLM Adaptation** | Fine-tuning concepts, LoRA, QLoRA, quantization |
+| **Development** | Python applications, Streamlit, Flask, Django, REST APIs |
+| **Tools** | Git, GitHub, Jupyter Notebook, SQLite |
 
-## Featured Projects
+## 🧪 Areas I Explore
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Machine%20Learning-Model%20Building-2563EB?style=for-the-badge" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/Generative%20AI-LLM%20Applications-7C3AED?style=for-the-badge" alt="Generative AI" />
+<img src="https://img.shields.io/badge/Agentic%20AI-Tool%20Using%20Agents-0891B2?style=for-the-badge" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Computer%20Vision-Image%20Understanding-0F766E?style=for-the-badge" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/Explainable%20AI-Model%20Interpretability-9333EA?style=for-the-badge" alt="Explainable AI" />
+
+</div>
+
+```mermaid
+mindmap
+  root((AI & ML))
+    Machine Learning
+      Classification
+      Feature Engineering
+      Model Evaluation
+    Deep Learning
+      Neural Networks
+      Computer Vision
+    Generative AI
+      LLM Applications
+      Prompt Engineering
+      RAG
+      Fine-Tuning
+        LoRA
+        QLoRA
+        Quantization
+    Agentic AI
+      Tool Calling
+      Workflow Automation
+      Multi-Agent Concepts
+    Responsible AI
+      Explainability
+      Security
+      Validation
+```
+
+## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/firza-malik/ExportMateAI">ExportMateAI</a></h3>
-      <strong>AI-Powered Export Intelligence & Buyer Discovery</strong>
-      <p>An AI-assisted research application designed to help exporters discover and assess potential international B2B buyers.</p>
-      <ul>
-        <li>Finds potential international companies and researches their websites.</li>
-        <li>Extracts publicly available business information where found.</li>
-        <li>Uses an LLM for buyer-relevance analysis with supporting evidence checks.</li>
-        <li>Creates editable outreach email drafts for human review.</li>
-        <li>Provides a Streamlit interface and CSV export.</li>
-      </ul>
-      <sub>Python · Streamlit · Olostep API · LLM APIs · Pandas</sub><br/>
-      <a href="https://exportmateai-k2prvwbvtltqclj4ykvkxr.streamlit.app/">Live Demo</a> · <a href="https://github.com/firza-malik/ExportMateAI">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/firza-malik/NetGuardAI">NetGuardAI</a></h3>
-      <strong>Qwen-Based Network Threat Detection Research</strong>
-      <p>A local AI security project exploring network traffic classification and natural-language explanations for suspicious activity.</p>
-      <ul>
-        <li>Explores network-flow classification using machine-learning models.</li>
-        <li>Includes Qwen 2.5 3B QLoRA fine-tuning experiments.</li>
-        <li>Uses CIC-IDS2017 data for model experimentation.</li>
-        <li>Provides a Streamlit SOC-style dashboard for reviewing findings.</li>
-      </ul>
-      <sub>Python · Scikit-learn · Qwen · QLoRA · Streamlit</sub><br/>
-      <a href="https://github.com/firza-malik/NetGuardAI">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/firza-malik/phishing-attack-detection">Phishing Attack Detection</a></h3>
-      <strong>Neural-Network-Based URL Classification</strong>
-      <p>A Streamlit application that extracts URL characteristics and uses a trained ANN model to estimate possible phishing activity.</p>
-      <ul>
-        <li>Extracts URL-based features for model input.</li>
-        <li>Applies saved preprocessing and a TensorFlow/Keras ANN model.</li>
-        <li>Displays a prediction through an interactive interface.</li>
-      </ul>
-      <sub>Python · TensorFlow · Keras · Streamlit · Scikit-learn</sub><br/>
-      <a href="https://github.com/firza-malik/phishing-attack-detection">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/firza-malik/research-help">Research Help</a></h3>
-      <strong>AI-Powered Study & Research Assistant</strong>
-      <p>A Streamlit application for research discovery, AI-assisted academic drafting, PDF export, note management, and study planning.</p>
-      <ul>
-        <li>Connects to academic paper discovery services.</li>
-        <li>Generates editable assignment drafts with an LLM API.</li>
-        <li>Supports local notes and PDF export.</li>
-      </ul>
-      <sub>Python · Streamlit · Gemini API · SQLite · REST APIs</sub><br/>
-      <a href="https://github.com/firza-malik/research-help">Repository</a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ExportMateAI](https://github.com/firza-malik/ExportMateAI)
+
+**AI-Powered Export Intelligence & Buyer Discovery**
+
+An AI-assisted research application designed to help Pakistani exporters discover and assess potential international B2B buyers.
+
+- Company discovery and website research
+- LLM-assisted buyer relevance analysis
+- Evidence-aware results and editable outreach drafts
+- Streamlit dashboard and CSV export
+
+<sub>Python · Streamlit · Olostep API · LLM APIs</sub>
+
+[Repository](https://github.com/firza-malik/ExportMateAI) · [Live Demo](https://exportmateai-k2prvwbvtltqclj4ykvkxr.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### [NetGuardAI](https://github.com/firza-malik/NetGuardAI)
+
+**Local AI Network Threat Detection**
+
+A research-oriented security project combining network-flow classification with Qwen-based explanations for suspicious activity.
+
+- ML-based network traffic experiments
+- Qwen 2.5 3B QLoRA fine-tuning experiments
+- CIC-IDS2017 dataset
+- Streamlit SOC-style dashboard
+
+<sub>Python · Scikit-learn · Qwen · QLoRA · Streamlit</sub>
+
+[Repository](https://github.com/firza-malik/NetGuardAI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Phishing Attack Detection](https://github.com/firza-malik/phishing-attack-detection)
+
+**Neural-Network-Based URL Classification**
+
+A web application that analyzes URL characteristics and uses a trained ANN model to estimate potential phishing activity.
+
+- URL feature extraction
+- Saved preprocessing and trained model
+- Interactive prediction interface
+
+<sub>Python · TensorFlow · Keras · Streamlit</sub>
+
+[Repository](https://github.com/firza-malik/phishing-attack-detection)
+
+</td>
+<td width="50%" valign="top">
+
+### [Research Help](https://github.com/firza-malik/research-help)
+
+**AI-Assisted Research & Study Tool**
+
+An application supporting research discovery and AI-assisted academic workflows.
+
+- Academic paper discovery integration
+- Editable AI-generated study drafts
+- Notes and PDF export workflow
+
+<sub>Python · Streamlit · Gemini API · SQLite</sub>
+
+[Repository](https://github.com/firza-malik/research-help)
+
+</td>
+</tr>
 </table>
 
-## Current Focus
+## 🔬 Research Direction
 
-- **RAG engineering:** retrieval quality, chunking strategies, and grounded responses.
-- **LLM engineering:** model integration, evaluation, quantization, and parameter-efficient fine-tuning.
-- **Agentic AI:** tool use, workflow orchestration, and multi-agent patterns.
-- **ML engineering:** robust preprocessing, validation, and model performance analysis.
-- **Secure AI applications:** input validation, secrets management, and safe integration patterns.
+I'm interested in applying AI to meaningful real-world problems, especially in healthcare and decision-support systems.
 
-## GitHub Activity
+One research direction I'm exploring is an **explainable multimodal AI framework for early stroke detection**, combining brain MRI information with selected clinical variables. The work considers separate imaging and clinical baselines, a fusion approach, and explainability methods such as Grad-CAM and SHAP.
+
+```mermaid
+flowchart TD
+    A[Brain MRI] --> B[Image Preprocessing]
+    C[Clinical Variables] --> D[Clinical Data Preparation]
+    B --> E[Image Model]
+    D --> F[Clinical Model]
+    E --> G[Multimodal Fusion]
+    F --> G
+    G --> H[Prediction]
+    H --> I[Explainability]
+    I --> J[Grad-CAM + SHAP]
+
+    classDef input fill:#10243A,stroke:#22D3EE,color:#EAF6FF
+    classDef model fill:#17243B,stroke:#58A6FF,color:#EAF6FF
+    classDef output fill:#241D42,stroke:#A78BFA,color:#F4EDFF
+    class A,C input
+    class B,D,E,F,G model
+    class H,I,J output
+```
+
+## ✍️ Writing & Knowledge Sharing
+
+I also use writing and notebook-based experimentation to document ideas, explore datasets, and share what I learn.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<a href="https://medium.com/@firzamalik10"><img src="https://img.shields.io/badge/Medium-Articles%20%26%20Technical%20Writing-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Read my Medium articles" /></a>
+<a href="https://www.kaggle.com/firzamalik"><img src="https://img.shields.io/badge/Kaggle-Notebooks%20%26%20Datasets-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Explore my Kaggle profile" /></a>
 
 </div>
 
-## Let's Connect
+## 🎯 Current Focus
 
-I'm open to discussing **AI engineering, machine learning, generative AI applications, and technical collaborations**.
+- Building stronger end-to-end machine learning workflows.
+- Improving RAG quality and LLM application evaluation.
+- Experimenting with fine-tuning, LoRA, QLoRA, and quantization.
+- Exploring agentic workflows and multi-agent system design.
+- Developing secure, explainable, and useful AI applications.
 
-- **Email:** [firzamalik10@gmail.com](mailto:firzamalik10@gmail.com)
-- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/firza-malik-7792812a1/)
-- **GitHub:** [Explore my repositories](https://github.com/firza-malik)
+## 📊 GitHub Analytics
 
 <div align="center">
-  <sub>Building practical AI systems through thoughtful engineering.</sub>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=firza-malik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/firza-malik/firza-malik/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+
+</div>
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with people working on **AI engineering, machine learning, Generative AI, research, and practical AI applications**.
+
+<div align="center">
+
+<a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-firzamalik10%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Firza" /></a>
+<a href="https://www.linkedin.com/in/firza-malik-7792812a1/"><img src="https://img.shields.io/badge/LinkedIn-Firza%20Malik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://medium.com/@firzamalik10"><img src="https://img.shields.io/badge/Medium-Follow-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium profile" /></a>
+<a href="https://www.kaggle.com/firzamalik"><img src="https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile" /></a>
+
+<br/><br/>
+
+<sub>“Build with curiosity. Evaluate with honesty. Improve with purpose.”</sub>
+
 </div>
