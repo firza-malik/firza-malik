@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://firza-malik.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+Practical+AI+%26+ML+Solutions;Developing+Generative+AI+Applications;Exploring+RAG+Pipelines+%26+AI+Agents;Experimenting+with+LoRA+%26+QLoRA;Turning+Ideas+into+Intelligent+Applications" alt="Animated AI engineering introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=850&lines=Machine+Learning+%26+Predictive+Modeling;Python+%26+Data+Preprocessing;Deep+Learning+%26+Computer+Vision;Generative+AI+%26+LLM+Applications;RAG+Pipelines+%26+AI+Agent+Workflows;Building+and+Deploying+AI+Applications" alt="Animated AI engineering introduction" />
 </a>
 
 <a href="mailto:firzamalik10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -22,7 +22,25 @@
 
 <br/><br/>
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=820&lines=Building+Practical+AI+%26+ML+Solutions;Exploring+Generative+AI+%26+LLM+Applications;Designing+RAG+Pipelines+%26+AI+Agents;Experimenting+with+LoRA%2C+QLoRA+%26+Quantization;Turning+Ideas+into+Intelligent+Applications" alt="Animated AI engineering introduction" /></a>
+</div>
+
+---
+
+<!-- ═══════════════════════════════════════ PORTFOLIO SHOWCASE ═══════════════════════════════════════ -->
+
+<div align="center">
+
+## 🌐 My Portfolio
+
+<a href="https://firza-malik.vercel.app/">
+  <img src="https://image.thum.io/get/width/1400/crop/850/noanimate/https://firza-malik.vercel.app/" width="100%" alt="Preview of Firza Malik's AI Engineer portfolio website" />
+</a>
+
+<sub>
+  <b><a href="https://firza-malik.vercel.app/">firza-malik.vercel.app</a></b>
+  &nbsp;·&nbsp;
+  <a href="https://firza-malik.vercel.app/">Explore my projects, skills and AI engineering journey</a>
+</sub>
 
 </div>
 
