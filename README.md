@@ -284,12 +284,12 @@ I also use writing and notebook-based experimentation to document ideas, explore
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=firza-malik&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=firza-malik&theme=tokyonight" alt="GitHub profile summary" />
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=firza-malik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firza-malik&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+<img height="170" src="https://streak-stats.demolab.com?user=firza-malik&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 <br/>
 
