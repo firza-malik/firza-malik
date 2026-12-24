@@ -225,32 +225,40 @@ I'm interested in exploring how AI can become more capable, explainable, efficie
 - **Applied Machine Learning** — building and evaluating models for meaningful real-world problems.
 
 ```mermaid
-mindmap
-  root((AI Research))
-    Generative AI
-      LLM Applications
-      Evaluation
-      Adaptation
-    Agentic AI
-      Tool-Using Agents
-      Multi-Agent Systems
-      Autonomous Workflows
-    Explainable AI
-      Interpretability
-      Grad-CAM
-      SHAP
-    Efficient LLMs
-      LoRA
-      QLoRA
-      Quantization
-    AI Security
-      Responsible AI
-      Validation
-      Trustworthy Systems
-    Applied ML
-      Model Development
-      Feature Engineering
-      Evaluation
+flowchart TB
+    A([AI Research & Innovation])
+
+    A --> B[Generative AI & LLMs]
+    A --> C[Agentic AI]
+    A --> D[Explainable AI]
+    A --> E[Efficient LLMs]
+    A --> F[AI Security]
+    A --> G[Applied Machine Learning]
+
+    B --> B1[LLM Applications]
+    B --> B2[Evaluation & Adaptation]
+
+    C --> C1[Tool-Using Agents]
+    C --> C2[Multi-Agent Workflows]
+
+    D --> D1[Model Interpretability]
+    D --> D2[Grad-CAM & SHAP]
+
+    E --> E1[LoRA & QLoRA]
+    E --> E2[Quantization]
+
+    F --> F1[Responsible AI]
+    F --> F2[Validation & Trust]
+
+    G --> G1[Model Development]
+    G --> G2[Feature Engineering]
+
+    classDef core fill:#10243A,stroke:#22D3EE,color:#EAF6FF,stroke-width:3px
+    classDef domain fill:#17243B,stroke:#58A6FF,color:#EAF6FF,stroke-width:1.5px
+    classDef detail fill:#241D42,stroke:#A78BFA,color:#F4EDFF
+    class A core
+    class B,C,D,E,F,G domain
+    class B1,B2,C1,C2,D1,D2,E1,E2,F1,F2,G1,G2 detail
 ```
 
 ## ✍️ Writing & Knowledge Sharing
